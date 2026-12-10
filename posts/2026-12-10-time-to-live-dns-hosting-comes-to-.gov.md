@@ -2,6 +2,7 @@
 title: "Time to live: DNS hosting comes to .gov"
 layout: layouts/post
 date: 2026-12-10
+author: Cameron Dixon
 excerpt: Free, built-in DNS, now in private preview
 tags:
   - posts
