@@ -16,7 +16,7 @@ DNS hosting is now built into the .gov registrar and **available to select organ
 
 ## Queries and inquiries
 
-For a domain to be used on the internet, it needs a Domain Name System (DNS) name server to answer authoritatively on its behalf. Most people don’t run their own name servers. They use a [DNS hosting service](../domains/dns-hosting/) – usually the one offered by their registrar, the place they procured their domain.
+For a domain to be used on the internet, it needs a Domain Name System (DNS) name server to answer authoritatively on its behalf. Most people don’t run their own name servers. They use a [DNS hosting service](../../domains/dns-hosting/) – usually the one offered by their registrar, the place they procured their domain.
 
 Modern registrars host a domain’s DNS by default and they typically do it for free. Because it’s the norm and is costless, most users don’t think a whole lot about DNS hosting. They only know they can easily set DNS records in a nice web interface.
 
@@ -78,4 +78,4 @@ Up next, we plan to expand availability to new domains and existing ones that wa
 
 This work positions us, with our colleagues in CISA, to conduct more impactful defensive cybersecurity work. This can include spotting risky configurations, like records pointing at cloud resources that no longer exist, and warning governments before someone else claims them.
 
-If you’re from the government, we’re here to help. Our registrar, including all the code for DNS hosting, is [open source](https://github.com/cisagov/manage.get.gov/). You can follow our progress in our [roadmap](https://github.com/orgs/cisagov/projects/100/views/1) and [contact us](https://get.gov/contact/) with any questions.
+If you’re from the government, we’re here to help. Our registrar, including all the code for DNS hosting, is [open source](https://github.com/cisagov/manage.get.gov/). You can follow our progress in our [roadmap](https://github.com/orgs/cisagov/projects/100/views/1) and [contact us](../../contact/) with any questions.
