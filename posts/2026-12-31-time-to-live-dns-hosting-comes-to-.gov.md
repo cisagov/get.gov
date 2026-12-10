@@ -34,7 +34,7 @@ All of this adds up to .gov domains that get registered but not used. Almost 9% 
 
 We want the public to see a .gov domain when they interact with their government online, so we made it easier for governments to start using a .gov domain.
 
-We [acquired](https://sam.gov/workspace/contract/opp/84b13553be9643f6bd143480a4567352/view)access to a leading vendor’s authoritative DNS service and developed infrastructure to "white label" it, abstracting the underlying setup from our users. We also designed a simple interface to manage DNS records and refined it through multiple rounds of usability testing.
+We [acquired](https://sam.gov/workspace/contract/opp/84b13553be9643f6bd143480a4567352/view) access to a leading vendor’s authoritative DNS service and developed infrastructure to "white label" it, abstracting the underlying setup from our users. We also designed a simple interface to manage DNS records and refined it through multiple rounds of usability testing.
 
 Users can easily:
 
