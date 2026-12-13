@@ -6,7 +6,7 @@ import pluginNavigation from '@11ty/eleventy-navigation'; // Allows nested side 
 import markdownIt from 'markdown-it';
 import markdownItAttrs from 'markdown-it-attrs';
 import markdownItAnchor from 'markdown-it-anchor';
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 import svgSprite from "eleventy-plugin-svg-sprite";
 import slugify from '@sindresorhus/slugify';
 import { imageShortcode, imageWithClassShortcode } from './config/index.js';

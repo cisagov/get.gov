@@ -1,5 +1,4 @@
 const path = require('path');
-const Image = require('@11ty/eleventy-img');
 
 async function imageWithClassShortcode(
   src,
@@ -14,6 +13,7 @@ async function imageWithClassShortcode(
 
   const ext = path.extname(src);
   const fileType = ext.replace('.', '');
+  const { default: Image } = await import('@11ty/eleventy-img');
 
   const metadata = await Image(src, {
     formats: [fileType],
