@@ -58,7 +58,7 @@ We’ve architected DNS hosting so we can change backend providers without regis
 
 ## We hold these name servers to be self-evident
 
-DNS hosting frees governments from needing to set up DNS elsewhere. This liberty is reflected in the hostnames we chose for the dns.gov name servers that get assigned to domains: each label is an expressive word from the Declaration of Independence.
+DNS hosting frees governments from needing to set up DNS elsewhere. This liberty is reflected in the hostnames we chose for the `dns.gov` name servers that get assigned to domains: each label is an expressive word from the Declaration of Independence.
 
 Each domain is randomly assigned one of these five sets of name servers, where each hostname follows the form `<name>.dns.gov`:
 
@@ -74,7 +74,7 @@ Each domain is randomly assigned one of these five sets of name servers, where e
 
 Most governments new to .gov aren’t new to the internet -- they’re migrating from a .org, .us, or .com domain, where their registrar hosts DNS. By offering DNS hosting, we are removing a major point of friction between getting a .gov domain and actually launching a website or migrating email.
 
-Up next, we plan to expand availability to new domains and existing ones that want to switch to our DNS hosting service. Eventually, we want to allow domains to use us as a secondary DNS provider. We also intend to support users in making more secure DNS choices. This might include, for example, nudges on setting email authentication records or adding friction to make insecure actions harder to take.
+Up next, we plan to expand availability to all new domains and existing ones that want to switch to our DNS hosting service. Eventually, we want to allow domains to use us as a secondary DNS provider. We also intend to support users in making more secure DNS choices. This might include, for example, nudges on setting email authentication records or adding friction to make insecure actions harder to take.
 
 This work positions us, with our colleagues in CISA, to conduct more impactful defensive cybersecurity work. This can include spotting risky configurations, like records pointing at cloud resources that no longer exist, and warning governments before someone else claims them.
 
