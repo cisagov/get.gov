@@ -38,7 +38,7 @@ Get more [help with domain management](../domain-management).
 <p class="border-bottom": 1px solid> </p>
 
 **Domain requirements**
-- [Your policies prohibit using a .gov domain for “commercial purposes." What does that mean?](#commercial-purposes)
+- [Your policies prohibit using a .gov domain for “commercial purposes.” What does that mean?](#commercial-purposes)
 
 <p class="border-bottom": 1px solid> </p>
 
@@ -148,7 +148,7 @@ If your organization already has email operating on a non-.gov domain, you may b
 ## Your policies prohibit using a .gov domain for “commercial purposes.” What does that mean? {#commercial-purposes}
 The [DOTGOV Act of 2020](https://uscode.house.gov/us/usc/119-124/t6/s665/){.usa-link--external}{target="_blank"} states that .gov domains “may not be used for commercial … purposes.” This means a .gov domain may not be used for purposes that would solely promote a commercial entity or their activities. For example, a .gov website should not include promotional space that can be directly purchased (e.g., web advertising). However, a .gov domain can be used in ways that promote commerce where such promotion primarily serves a public purpose rather than private interests. As appropriate, this might include the names or logos of private enterprises on a .gov website. 
 
-Not all government activities that involve money constitute “commercial purposes." For example, a state Department of Motor Vehicles could use a .gov domain to collect payment for license renewals. Payment for government services, or for the entity’s own fundraising (as appropriate), would not constitute “commercial purposes." 
+Not all government activities that involve money constitute “commercial purposes.” For example, a state Department of Motor Vehicles could use a .gov domain to collect payment for license renewals. Payment for government services, or for the entity’s own fundraising (as appropriate), would not constitute “commercial purposes.” 
 
 **Prohibited commercial uses include**: 
 * Displaying sponsored content or advertising, paid for by commercial entities, without a clear public purpose (e.g., banner ads) 

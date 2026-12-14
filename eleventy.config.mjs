@@ -1,7 +1,6 @@
 import * as fs from 'node:fs';
 
 import { DateTime } from 'luxon';
-import pluginRss from'@11ty/eleventy-plugin-rss';
 import pluginNavigation from '@11ty/eleventy-navigation'; // Allows nested side nav items.
 import markdownIt from 'markdown-it';
 import markdownItAttrs from 'markdown-it-attrs';
@@ -43,7 +42,6 @@ export default function (config) {
   config.watchIgnores.delete('_data/assetPaths.json');
   
   // Add plugins
-  config.addPlugin(pluginRss);
   config.addPlugin(pluginNavigation);
 
   //// SVG Sprite Plugin for USWDS USWDS icons
